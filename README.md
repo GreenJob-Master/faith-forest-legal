@@ -29,7 +29,7 @@ GitHub Pages는 `/legal/terms` 요청에 `terms.html`을 돌려주므로, 앱의
 | 상호·대표자·사업자등록번호·주소 | 모든 문서의 위쪽 `운영:`과 바닥글, `index.html`의 운영자 정보 | 상호는 스토어에 보이는 개발자 이름과 같게 |
 | 문의 이메일 | 모든 문서의 `mailto:`, `config.js`의 `supportEmail` | 앱의 `SUPPORT_EMAIL`과 같게 |
 | 개인정보 보호책임자 | `privacy.html` | 이름(직책) |
-| 시행일 | `terms`·`privacy`·`sensitive`·`overseas` | 네 문서가 같은 날짜 |
+| 시행일 | `terms`·`privacy`·`sensitive`·`overseas` | 문서마다 다를 수 있음. `src/test-utils/legalSite.ts`의 값과 같게(지금은 `terms`만 2026년 11월 19일, 나머지 셋은 2027년 1월 4일) |
 | Supabase 주소·공개 키 | `config.js` | 앱의 `.env.local`과 같은 값 |
 | 로그인 제공자 | `config.js`의 `oauthProviders` | 앱의 `EXPO_PUBLIC_OAUTH_PROVIDERS`와 같게 |
 
